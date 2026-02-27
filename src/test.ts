@@ -3,7 +3,7 @@
  * Simple verification script for claude-code-executor
  */
 
-import { execute } from './src/index';
+import { execute } from './index';
 
 console.log('Testing claude-code-executor...\n');
 
