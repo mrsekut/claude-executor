@@ -1,11 +1,31 @@
 {
-  "name": "@mrsekut/claude-code-executor",
+  "name": "claude-code-executor",
   "version": "0.1.0",
+  "description": "A TypeScript library for executing Claude Code sessions programmatically",
   "type": "module",
   "main": "./src/index.ts",
   "types": "./src/index.ts",
   "exports": {
     ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "executor",
+    "ai",
+    "bun"
+  ],
+  "author": "mrsekut",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrsekut/claude-executor.git"
   },
   "devDependencies": {
     "@types/bun": "latest"

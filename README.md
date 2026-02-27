@@ -1,4 +1,4 @@
-# @mrsekut/claude-code-executor
+# claude-code-executor
 
 A TypeScript library for executing Claude Code sessions programmatically.
 
@@ -17,14 +17,8 @@ A TypeScript library for executing Claude Code sessions programmatically.
 
 ## Installation
 
-### Development (using bun link)
-
 ```bash
-# In this directory
-bun link
-
-# In your project
-bun link @mrsekut/claude-code-executor
+bun add claude-code-executor
 ```
 
 ## Usage
@@ -32,7 +26,7 @@ bun link @mrsekut/claude-code-executor
 ### Basic Example
 
 ```typescript
-import { execute } from '@mrsekut/claude-code-executor';
+import { execute } from 'claude-code-executor';
 
 const result = await execute('Create a simple web server');
 
@@ -48,7 +42,7 @@ if (result.success) {
 ### With Options
 
 ```typescript
-import { execute } from '@mrsekut/claude-code-executor';
+import { execute } from 'claude-code-executor';
 
 const result = await execute('Create a simple web server', {
   cwd: '/path/to/project',
