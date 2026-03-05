@@ -1,6 +1,6 @@
 {
   "name": "claude-code-executor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A TypeScript library for executing Claude Code sessions programmatically",
   "type": "module",
   "main": "./src/index.ts",
